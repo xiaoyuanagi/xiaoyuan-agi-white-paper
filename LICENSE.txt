@@ -1,0 +1,25 @@
+小袁AGI · 羽佳 AGI 级自主进化优化白皮书 · v1.0.0
+Copyright © 2026 小袁AGI
+
+Unless otherwise stated:
+
+1. Text and figures in this white paper are licensed under the
+   Creative Commons Attribution 4.0 International License (CC BY 4.0).
+   You may share and adapt them for any purpose, provided that you give
+   appropriate credit, link to the license, and indicate if changes were made.
+   License text: https://creativecommons.org/licenses/by/4.0/legalcode
+
+2. Code snippets and runnable code shown in this white paper are licensed
+   under the MIT License.
+
+Suggested attribution:
+  小袁AGI (2026). 羽佳 AGI 级自主进化优化白皮书
+  (Yujia AGI-Level Self-Evolution Optimization White Paper), v1.0.0.
+
+Contact:
+  Email: 12922152732@qq.com
+  WeChat / Alipay: 13837824780
+  Web: https://xiaoyuanagi.itch.io/
+
+This white paper is a research report. It is not an AGI model, not a benchmark
+dataset, and does not promise scores, rankings, funding, or admissions.
